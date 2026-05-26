@@ -19,7 +19,21 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_BACKGROUND_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_BACKGROUND_LOCATION"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "IzaSyD7esik929CKBG2rD8nHCZfS8oOsE1OrAM"
+        }
+      },
+      "package": "com.anonymous.mechanicapp"
     },
     "web": {
       "output": "static",
@@ -37,6 +51,13 @@
           "dark": {
             "backgroundColor": "#000000"
           }
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow MechCare to access your location to find nearby garages and mechanics.",
+          "locationWhenInUsePermission": "Allow MechCare to access your location to find nearby garages."
         }
       ]
     ],
